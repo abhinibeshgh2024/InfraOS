@@ -1,0 +1,6 @@
+{
+  "name": "InfraOS",
+  "description": "Infrastructure Intelligence, Lifecycle Management, Decision Support & Vizag Twin City",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
